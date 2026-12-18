@@ -1,11 +1,11 @@
 """
-EKA Cover Generator v6.0
+EKA Cover Generator v7.0
 
 Adds Gumroad square thumbnails (1200 x 1200 by default, exceeding the
 minimum 600 x 600 requirement supplied by the user).
 
 Requires: Pillow
-Run: python eka_cover_generator_v6.0.py
+Run: python eka_cover_generator_v7.0.py
 """
 from __future__ import annotations
 import math
@@ -19,7 +19,7 @@ USE_GRADIENT_BACKGROUND = True
 USE_HD_PRINT_VERSION = True
 
 # ---------------- Brand configuration ----------------
-VERSION = "6.0"
+VERSION = "7.0, 2026-12-05"
 SERIES_1 = "EXECUTABLE KNOWLEDGE"
 SERIES_2 = "ARCHITECTURE (EKA)"
 DISCIPLINE = "Mastering Ontology Engineering"
